@@ -12,6 +12,7 @@ const base = document.getElementById("base");
 const btnStartProtocols = document.getElementById("btn-start__protocols");
 const btnStartInfo = document.getElementById("btn-start__info");
 const menuType__close = document.getElementsByClassName("menu__type");
+// Создаём класс 
 const btnTypeTonometer__class = document.getElementsByClassName(
   "btn-type__tonometer"
 );
@@ -24,13 +25,21 @@ const btnTypeThermometer__class = document.getElementsByClassName(
 const btnTypeThermometerWarehouse__class = document.getElementsByClassName(
   "btn-type__thermometer__warehouse"
 );
+const btnTypeHygrometer__class = document.getElementsByClassName(
+  "btn-type__hygrometer"
+);
+// Выделяем ID
 const btnTypeTonometer__id = document.getElementById("btn-type__tonometer");
 const btnTypePulsOximeter__id = document.getElementById(
   "btn-type__puls_oximeter"
 );
 const btnTypeThermometer__id = document.getElementById("btn-type__thermometer");
 const btnTypeThermometerWarehouse__id = document.getElementById("btn-type__thermometer__warehouse");
+const btnTypeHygrometer__id = document.getElementById("btn-type__hygrometer");
+
 const menyDevice__close = document.getElementsByClassName("menu__device");
+const menyDevice = document.getElementById("menu__device");
+// Задаём кнопку
 const btnTypeTonometer = document.getElementsByClassName("btn-type__tonometer");
 const btnTypeThermometer = document.getElementsByClassName(
   "btn-type__thermometer"
@@ -41,10 +50,24 @@ const btnTypeThermometerWarehouse = document.getElementsByClassName(
 const btnTypePulsOximeter = document.getElementsByClassName(
   "btn-type__puls_oximeter"
 );
+const btnTypeHygrometer = document.getElementsByClassName(
+  "btn-type__hygrometer"
+);
+
 const imgExample = document.getElementsByClassName("img_example");
 const btnInfoMenu = document.getElementsByClassName("btn-info-menu");
 const infoMenu = document.getElementsByClassName("info-menu");
 const menuInfoValue = document.getElementsByClassName("menu-info-value");
+const btnBackDevice = document.getElementById("button__back__to__device");
+const btnBackType = document.getElementById("button__back__to__type");
+
+// Эвент при нажатии на назад по девайсам
+
+btnBackDevice.addEventListener("click", function () {
+  count = document.getElementsByClassName("full-info");
+  count[0].classList.add("hide");
+  menyDevice.classList.remove("hide")
+});
 
 // Эвент при нажатии на протоколы
 
@@ -93,6 +116,7 @@ btnTypeTonometer__id.addEventListener("click", function () {
   btnTypePulsOximeter__id.classList.remove("active");
   btnTypeThermometer__id.classList.remove("active");
   btnTypeThermometerWarehouse__id.classList.remove("active");
+  btnTypeHygrometer__id.classList.remove("active");
   for (i = 0; i < btnTypePulsOximeter__class.length; i++) {
     btnTypePulsOximeter__class[i].classList.add("hide");
   }
@@ -104,6 +128,9 @@ btnTypeTonometer__id.addEventListener("click", function () {
   }
   for (i = 0; i < btnTypeThermometerWarehouse__class.length; i++) {
     btnTypeThermometerWarehouse__class[i].classList.add("hide");
+  }
+  for (i = 0; i < btnTypeHygrometer__class.length; i++) {
+    btnTypeHygrometer__class[i].classList.add("hide");
   }
   for (i = 0; i < btnTypeTonometer__class.length; i++) {
     btnTypeTonometer__class[i].classList.remove("hide");
@@ -118,6 +145,7 @@ btnTypePulsOximeter__id.addEventListener("click", function () {
   btnTypeTonometer__id.classList.remove("active");
   btnTypeThermometer__id.classList.remove("active");
   btnTypeThermometerWarehouse__id.classList.remove("active");
+  btnTypeHygrometer__id.classList.remove("active");
   for (i = 0; i < btnTypePulsOximeter__class.length; i++) {
     btnTypePulsOximeter__class[i].classList.add("hide");
   }
@@ -129,6 +157,9 @@ btnTypePulsOximeter__id.addEventListener("click", function () {
   }
   for (i = 0; i < btnTypeThermometerWarehouse__class.length; i++) {
     btnTypeThermometerWarehouse__class[i].classList.add("hide");
+  }
+  for (i = 0; i < btnTypeHygrometer__class.length; i++) {
+    btnTypeHygrometer__class[i].classList.add("hide");
   }
   for (i = 0; i < btnTypePulsOximeter__class.length; i++) {
     btnTypePulsOximeter__class[i].classList.remove("hide");
@@ -143,6 +174,7 @@ btnTypeThermometer__id.addEventListener("click", function () {
   btnTypeTonometer__id.classList.remove("active");
   btnTypePulsOximeter__id.classList.remove("active");
   btnTypeThermometerWarehouse__id.classList.remove("active");
+  btnTypeHygrometer__id.classList.remove("active");
   for (i = 0; i < btnTypePulsOximeter__class.length; i++) {
     btnTypePulsOximeter__class[i].classList.add("hide");
   }
@@ -154,6 +186,9 @@ btnTypeThermometer__id.addEventListener("click", function () {
   }
   for (i = 0; i < btnTypeThermometerWarehouse__class.length; i++) {
     btnTypeThermometerWarehouse__class[i].classList.add("hide");
+  }
+  for (i = 0; i < btnTypeHygrometer__class.length; i++) {
+    btnTypeHygrometer__class[i].classList.add("hide");
   }
   for (i = 0; i < btnTypeThermometer__class.length; i++) {
     btnTypeThermometer__class[i].classList.remove("hide");
@@ -168,6 +203,39 @@ btnTypeThermometerWarehouse__id.addEventListener("click", function () {
   btnTypeTonometer__id.classList.remove("active");
   btnTypePulsOximeter__id.classList.remove("active");
   btnTypeThermometer__id.classList.remove("active");
+  btnTypeHygrometer__id.classList.remove("active");
+  for (i = 0; i < btnTypePulsOximeter__class.length; i++) {
+    btnTypePulsOximeter__class[i].classList.add("hide");
+  }
+  for (i = 0; i < btnTypeTonometer__class.length; i++) {
+    btnTypeTonometer__class[i].classList.add("hide");
+  }
+  for (i = 0; i < btnTypeThermometer__class.length; i++) {
+    btnTypeThermometer__class[i].classList.add("hide");
+  }
+  for (i = 0; i < btnTypeThermometer__class.length; i++) {
+    btnTypeThermometer__class[i].classList.add("hide");
+  }
+  for (i = 0; i < btnTypeHygrometer__class.length; i++) {
+    btnTypeHygrometer__class[i].classList.add("hide");
+  }
+  for (i = 0; i < btnTypeThermometerWarehouse__class.length; i++) {
+    btnTypeThermometerWarehouse__class[i].classList.remove("hide");
+  }
+});
+
+// Эвент при нажатии на гирометры
+
+btnTypeHygrometer__id.addEventListener("click", function () {
+  this.classList.add("active");
+  menyDevice__close[0].classList.remove("hide");
+
+  btnTypeTonometer__id.classList.remove("active");
+  btnTypePulsOximeter__id.classList.remove("active");
+  btnTypeThermometer__id.classList.remove("active");
+  btnTypeThermometerWarehouse__id.classList.remove("active");
+
+
   for (i = 0; i < btnTypePulsOximeter__class.length; i++) {
     btnTypePulsOximeter__class[i].classList.add("hide");
   }
@@ -181,7 +249,10 @@ btnTypeThermometerWarehouse__id.addEventListener("click", function () {
     btnTypeThermometer__class[i].classList.add("hide");
   }
   for (i = 0; i < btnTypeThermometerWarehouse__class.length; i++) {
-    btnTypeThermometerWarehouse__class[i].classList.remove("hide");
+    btnTypeThermometerWarehouse__class[i].classList.add("hide");
+  }
+  for (i = 0; i < btnTypeHygrometer__class.length; i++) {
+    btnTypeHygrometer__class[i].classList.remove("hide");
   }
 });
 
@@ -200,6 +271,9 @@ for (var i = 0; i < btnTypeThermometerWarehouse.length; i++) {
     }
     for (var j = 0; j < btnTypeThermometer.length; j++) {
       btnTypeThermometer[j].classList.remove("active");
+    }
+    for (var j = 0; j < btnTypeHygrometer.length; j++) {
+      btnTypeHygrometer[j].classList.remove("active");
     }
     for (var j = 0; j < imgExample.length; j++) {
       imgExample[j].classList.add("hide");
@@ -230,6 +304,9 @@ for (var i = 0; i < btnTypeThermometer.length; i++) {
     for (var j = 0; j < btnTypeThermometerWarehouse.length; j++) {
       btnTypeThermometerWarehouse[j].classList.remove("active");
     }
+    for (var j = 0; j < btnTypeHygrometer.length; j++) {
+      btnTypeHygrometer[j].classList.remove("active");
+    }
     for (var j = 0; j < imgExample.length; j++) {
       imgExample[j].classList.add("hide");
     }
@@ -259,6 +336,9 @@ for (var i = 0; i < btnTypeTonometer.length; i++) {
     }
     for (var j = 0; j < btnTypeThermometerWarehouse.length; j++) {
       btnTypeThermometerWarehouse[j].classList.remove("active");
+    }
+    for (var j = 0; j < btnTypeHygrometer.length; j++) {
+      btnTypeHygrometer[j].classList.remove("active");
     }
     for (var j = 0; j < imgExample.length; j++) {
       imgExample[j].classList.add("hide");
@@ -297,6 +377,9 @@ for (var i = 0; i < btnTypePulsOximeter.length; i++) {
     for (var j = 0; j < btnTypeThermometerWarehouse.length; j++) {
       btnTypeThermometerWarehouse[j].classList.remove("active");
     }
+    for (var j = 0; j < btnTypeHygrometer.length; j++) {
+      btnTypeHygrometer[j].classList.remove("active");
+    }
     for (var j = 0; j < imgExample.length; j++) {
       imgExample[j].classList.add("hide");
     }
@@ -307,6 +390,39 @@ for (var i = 0; i < btnTypePulsOximeter.length; i++) {
     VerificationToolErrorValue.classList.add("disable");
     base.classList.remove("hide");
   };
+
+}
+
+// Нажатие на любой гигрометр
+
+for (var i = 0; i < btnTypeHygrometer.length; i++) {
+  btnTypeHygrometer[i].onclick = function () {
+    for (var j = 0; j < btnTypeTonometer.length; j++) {
+      btnTypeTonometer[j].classList.remove("active");
+    }
+    for (var j = 0; j < btnTypePulsOximeter.length; j++) {
+      btnTypePulsOximeter[j].classList.remove("active");
+    }
+    for (var j = 0; j < btnTypeThermometer.length; j++) {
+      btnTypeThermometer[j].classList.remove("active");
+    }
+    for (var j = 0; j < btnTypeThermometerWarehouse.length; j++) {
+      btnTypeThermometerWarehouse[j].classList.remove("active");
+    }
+    for (var j = 0; j < btnTypeHygrometer.length; j++) {
+      btnTypeHygrometer[j].classList.remove("active");
+    }
+    for (var j = 0; j < imgExample.length; j++) {
+      imgExample[j].classList.add("hide");
+    }
+    methodology = this.value;
+    document.getElementById(methodology).classList.remove("hide");
+    this.classList.add("active");
+    document.getElementsByClassName("full-info")[0].classList.remove("hide");
+    VerificationToolErrorValue.classList.add("disable");
+    base.classList.remove("hide");
+  };
+
 }
 
 // Печать
